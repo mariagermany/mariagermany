@@ -4,11 +4,11 @@ I’m a Customer Support Supervisor. I coordinate shifts of 4–10 agents, coach
 
 ## Selected projects
 
-### [RuleShift Lite](https://github.com/mariagermany/ruleshift-lite) | Support knowledge management
+### [RuleShift Lite](RULESHIFT-CASE-STUDY.md) | Support operations
 
-When a policy deadline changes, old guidance can still sit in agent instructions. RuleShift Lite compares the old and new wording, flags related instructions, and shows the supporting excerpt so a reviewer can approve or dismiss the finding. It’s a rule-based course prototype, tested on fictional documents and not deployed in production.
+When a policy changes but agents still have the old answer, someone needs to flag it and get it fixed. I prototyped a workflow that sends confirmed changes to a Google Sheets queue without creating duplicates on retry. I used pilot feedback to simplify the handoff. Tested with fictional data, not deployed in production.
 
-[Try the live demo](https://mariagermany.github.io/ruleshift-lite/) · [Read the original project notes](https://github.com/mariagermany/ruleshift-lite#readme)
+[Read the case study](RULESHIFT-CASE-STUDY.md) · [Try the policy comparison demo](https://mariagermany.github.io/ruleshift-lite/)
 
 ### [Customer Churn Analysis](https://github.com/mariagermany/customer-churn-analysis/blob/main/README.md) | Support analytics
 
