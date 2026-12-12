@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="720" height="164" viewBox="0 0 720 164">
+<title id="title">RuleShift Lite workflow</title>
+<desc id="desc">Flag the old answer, confirm what changed, and send one request to the knowledge editor’s queue.</desc>
+<rect width="720" height="164" rx="14" fill="#f1f7f6"/>
+<g font-family="Arial, sans-serif">
+<text x="20" y="31" fill="#132f2d" font-size="19" font-weight="bold">From outdated answer to one tracked request</text>
+<g fill="#fff" stroke="#cae0dc">
+<rect x="20" y="54" width="210" height="90" rx="8"/><rect x="255" y="54" width="210" height="90" rx="8"/><rect x="490" y="54" width="210" height="90" rx="8"/>
+</g>
+<g fill="#155e55" font-size="12" font-weight="bold">
+<text x="34" y="77">01 · FLAG</text><text x="269" y="77">02 · CONFIRM</text><text x="504" y="77">03 · SEND</text>
+</g>
+<g fill="#193431" font-size="15" font-weight="bold">
+<text x="34" y="102">Find the outdated answer</text><text x="269" y="102">Check the change</text><text x="504" y="102">Send it to the editor</text>
+</g>
+<g fill="#425956" font-size="12">
+<text x="34" y="124">Highlight the old wording</text><text x="269" y="124">Review the old and new values</text><text x="504" y="124">One request in Google Sheets</text>
+</g>
+<path d="M236 99h13m-5-5 5 5-5 5m227-5h13m-5-5 5 5-5 5" stroke="#37746d" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>
