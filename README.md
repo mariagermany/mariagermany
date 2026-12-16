@@ -18,6 +18,10 @@ I used an anonymised course dataset to identify a group worth testing for target
 
 [View the notebook and its saved results](https://github.com/mariagermany/customer-churn-analysis/blob/main/analysis.ipynb)
 
+### Telegram bots | Workflow automation
+
+I launched two Telegram bots: a multi-currency expense tracker that logs purchases to Google Sheets, categorises them, and shows monthly totals; and a channel assistant that checks subscriptions, delivers a travel checklist, and forwards reader questions. I designed the workflows around a simple rule: one message or tap should be enough to get started.
+
 ## Education and research
 
 MSc student at HSE University · [ORCID](https://orcid.org/0009-0004-4165-3400)
